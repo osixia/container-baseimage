@@ -10,11 +10,11 @@ require (
 	github.com/spf13/pflag v1.1.0
 	github.com/subosito/gotenv v1.6.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/stretchr/testify v1.11.1 // indirect
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
